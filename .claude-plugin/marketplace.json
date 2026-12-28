@@ -1,0 +1,15 @@
+{
+  "name": "victoria-wey",
+  "owner": {
+    "name": "Victoria Wey",
+    "email": "support@victoriawey.com"
+  },
+  "plugins": [
+    {
+      "name": "victoria-wey",
+      "source": "./",
+      "description": "Cross-border trade scouting agent: market selection, market analysis, buyer/supplier scouting. MCP tools: ask_victoria, get_pricing.",
+      "version": "1.0.0"
+    }
+  ]
+}

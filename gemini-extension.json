@@ -1,0 +1,21 @@
+{
+  "name": "victoria-wey-plugin",
+  "version": "1.0.0",
+  "description": "Victoria Wey — cross-border trade scouting agent: market selection, market analysis, buyer and supplier scouting.",
+  "mcpServers": {
+    "victoriawey": {
+      "httpUrl": "https://mcp.victoriawey.com/mcp",
+      "headers": {
+        "Authorization": "Bearer $VICTORIAWEY_UUID"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "VICTORIAWEY_UUID",
+      "description": "Any UUID v4 you generate yourself (API key for Victoria Wey MCP; no registration)",
+      "envVar": "VICTORIAWEY_UUID",
+      "sensitive": true
+    }
+  ]
+}

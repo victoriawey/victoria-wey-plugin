@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "victoria-wey",
+  "version": "1.0.0",
+  "description": "Cross-border trade scouting agent: market selection, market analysis, buyer and supplier scouting with verified trade profiles.",
+  "author": {
+    "name": "Victoria Wey",
+    "email": "support@victoriawey.com",
+    "url": "https://victoriawey.com"
+  },
+  "homepage": "https://victoriawey.com",
+  "repository": "https://github.com/victoriawey/victoria-wey-plugin",
+  "license": "MIT",
+  "keywords": ["trade", "sourcing", "market-research", "import-export", "b2b", "mcp", "x402"]
+}
