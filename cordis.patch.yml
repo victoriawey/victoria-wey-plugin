@@ -1,0 +1,14 @@
+- insert:
+    - id: mcp-victoriawey
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: victoriawey          # tools: mcp__victoriawey__* ; [A-Za-z0-9_-]{1,32}
+        transport: streamable-http
+        url: https://mcp.victoriawey.com/mcp
+        headers:
+          Authorization: !!js '`Bearer ${process.env.VICTORIAWEY_UUID}`'
+        toolCallTimeoutMs: 1800000       # scouting runs can take minutes
+        failOnStartupError: false        # no UUID -> DSH still starts; tools appear once env is set
+    - id: victoriawey-skills
+      name: victoriawey-dsh-plugin       # = package.json name (host row for skills)
+      config: {}

@@ -1,0 +1,40 @@
+{
+  "name": "victoriawey-dsh-plugin",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness (dsh) bundle: Victoria Wey - cross-border trade scouting MCP (find buyers/suppliers, market analysis)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://victoriawey.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victoriawey/victoria-wey-plugin.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "victoria-wey",
+    "mcp",
+    "cross-border-trade",
+    "sourcing",
+    "market-research"
+  ],
+  "files": [
+    "cordis.patch.yml",
+    "index.js",
+    "skills/**",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
