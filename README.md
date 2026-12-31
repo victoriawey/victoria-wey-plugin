@@ -103,3 +103,9 @@ Free: market selection, market analysis. Scouting: $10 (type A, decision-maker) 
 - No secrets in this repository. Never commit your UUID.
 - License: MIT (see `LICENSE`).
 - Support: support@victoriawey.com
+
+## Listings
+
+- Official MCP Registry: `com.victoriawey/victoria@1.0.0` (active)
+- npm: `victoriawey-dsh-plugin@1.0.0`
+- This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
