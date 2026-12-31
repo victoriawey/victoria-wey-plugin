@@ -91,6 +91,19 @@ dsh plugin --profile web add github:victoriawey/victoria-wey-plugin
 ```bash
 opencode mcp add victoriawey --url https://mcp.victoriawey.com/mcp --header 'Authorization=Bearer <YOUR_UUID_V4>'
 ```
+Or add to `opencode.json` (opencode 1.x, verified with opencode 1.19.0):
+```json
+{
+  "mcp": {
+    "victoriawey": {
+      "type": "remote",
+      "url": "https://mcp.victoriawey.com/mcp",
+      "headers": { "Authorization": "Bearer <YOUR_UUID_V4>" }
+    }
+  }
+}
+```
+(opencode V2 uses `"mcp": { "servers": { "victoriawey": { ... } } }`.)
 
 **Kiro / OpenClaw / Grok Bot / NanoClaw / OpenHands / Google Antigravity**: load this repository as an Agent Plugins 1.0 plugin.
 

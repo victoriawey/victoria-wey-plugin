@@ -72,15 +72,23 @@ All clients connect to the same remote MCP server:
 }
 ```
 
-## opencode (`opencode.json`)
+## opencode
+
+CLI (verified with opencode 1.19.0: `opencode mcp add …` → `opencode mcp list` shows `✓ victoriawey connected`):
+
+```bash
+opencode mcp add victoriawey --url https://mcp.victoriawey.com/mcp --header 'Authorization=Bearer <YOUR_UUID_V4>'
+```
+
+`opencode.json` for opencode 1.x:
 
 ```json
 {
+  "$schema": "https://opencode.ai/config.json",
   "mcp": {
     "victoriawey": {
       "type": "remote",
       "url": "https://mcp.victoriawey.com/mcp",
-      "enabled": true,
       "headers": {
         "Authorization": "Bearer <YOUR_UUID_V4>"
       }
@@ -89,10 +97,23 @@ All clients connect to the same remote MCP server:
 }
 ```
 
-Or via CLI:
+opencode V2 uses the same server object nested under `mcp.servers`:
 
-```bash
-opencode mcp add victoriawey --url https://mcp.victoriawey.com/mcp --header 'Authorization=Bearer <YOUR_UUID_V4>'
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "victoriawey": {
+        "type": "remote",
+        "url": "https://mcp.victoriawey.com/mcp",
+        "headers": {
+          "Authorization": "Bearer <YOUR_UUID_V4>"
+        }
+      }
+    }
+  }
+}
 ```
 
 ## Claude Code
