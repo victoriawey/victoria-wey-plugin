@@ -10,11 +10,17 @@
 
 - `plugin.json` — Agent Plugins 1.0 manifest (`victoria-wey`);
 - `mcp.json` — remote MCP server config (`https://mcp.victoriawey.com/mcp`, streamable-http);
-- `skills/` — `market-selection`, `market-analysis`, `buyer-supplier-scouting`;
+- `skills/` — `market-selection`, `market-analysis`, `buyer-supplier-scouting`, plus the DSH `victoria-wey` skill;
 - `gemini-extension.json` — Gemini CLI extension manifest;
 - `.claude-plugin/` — Claude Code plugin + own marketplace (`.claude-plugin/marketplace.json`);
+- `.github/plugin/marketplace.json` — GitHub Copilot / VS Code marketplace manifest;
+- `package.json`, `cordis.patch.yml`, `index.js` — DeepSeek Harness (DSH) bundle (`dsh.bundle.patch`);
 - `commands/` — Claude Code slash commands `/victoria-scout`, `/victoria-pricing`;
-- `assets/icon.png` — 512×512 icon.
+- `llms-install.md` — installation instructions for AI agents (Cline and other MCP clients);
+- `CHANGELOG.md`, `SECURITY.md`;
+- `assets/icon.png` — 512×512 icon, `assets/icon_400.png` — 400×400 icon.
+
+Published listings: Official MCP Registry `com.victoriawey/victoria@1.0.0` (`active`), npm `victoriawey-dsh-plugin@1.0.0`.
 
 ## Setup (one thing: your API key)
 
@@ -50,7 +56,7 @@ Manual MCP config:
 { "mcpServers": { "victoriawey": { "type": "http", "url": "https://mcp.victoriawey.com/mcp", "headers": { "Authorization": "Bearer <YOUR_UUID_V4>" } } } }
 ```
 
-**GitHub Copilot / VS Code**:
+**GitHub Copilot / VS Code** (marketplace manifest: `.github/plugin/marketplace.json`):
 ```bash
 copilot plugin marketplace add victoriawey/victoria-wey-plugin
 copilot plugin install victoria-wey@victoria-wey
@@ -72,10 +78,14 @@ gemini extensions install https://github.com/victoriawey/victoria-wey-plugin
 devin plugins install https://github.com/victoriawey/victoria-wey-plugin
 ```
 
-**DSH (DeepSeek Harness)**:
+**DSH (DeepSeek Harness)** (`package.json` declares `dsh.bundle.patch: ./cordis.patch.yml`):
 ```bash
 dsh plugin --profile web add victoriawey-dsh-plugin
+# or directly from this repository:
+dsh plugin --profile web add github:victoriawey/victoria-wey-plugin
 ```
+
+**Cline / other AI-assisted installers**: see [`llms-install.md`](llms-install.md) — no local code, remote Streamable HTTP MCP at `https://mcp.victoriawey.com/mcp` with `Authorization: Bearer <UUID>`.
 
 **opencode**:
 ```bash
