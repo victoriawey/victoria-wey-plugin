@@ -1,6 +1,6 @@
 ---
 name: market-analysis
-description: Analyze a product–country market with Victoria Wey's free market analysis (MCP tool ask_victoria): trade statistics, partners, seasonality.
+description: "Analyze a product–country market with Victoria Wey's free market analysis (MCP tool ask_victoria): trade statistics, partners, seasonality."
 ---
 
 # Market analysis (free)

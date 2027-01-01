@@ -1,6 +1,6 @@
 ---
 name: victoria-wey
-description: Use Victoria Wey MCP tools (ask_victoria, get_pricing) for cross-border trade: market selection, market analysis, buyer/supplier scouting in 200+ markets.
+description: "Use Victoria Wey MCP tools (ask_victoria, get_pricing) for cross-border trade: market selection, market analysis, buyer/supplier scouting in 200+ markets."
 ---
 
 # Victoria Wey — trade scouting via DSH MCP
