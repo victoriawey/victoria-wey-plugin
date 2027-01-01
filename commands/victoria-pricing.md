@@ -1,4 +1,5 @@
 ---
+name: victoria-pricing
 description: Show Victoria Wey pricing (via get_pricing)
 ---
 

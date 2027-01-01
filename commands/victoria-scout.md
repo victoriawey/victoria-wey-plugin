@@ -1,4 +1,5 @@
 ---
+name: victoria-scout
 description: Find buyers or suppliers in a target country with Victoria Wey (starts the scouting flow via ask_victoria)
 ---
 
