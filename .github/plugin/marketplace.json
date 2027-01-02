@@ -5,13 +5,13 @@
     "email": "support@victoriawey.com"
   },
   "metadata": {
-    "description": "Victoria Wey - cross-border trade scouting agent (MCP + skills)",
+    "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "victoria-wey",
-      "description": "Cross-border trade scouting agent: market selection, market analysis, buyer/supplier scouting. MCP tools: ask_victoria, get_pricing.",
+      "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
       "version": "1.0.0",
       "source": "./"
     }

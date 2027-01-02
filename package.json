@@ -1,7 +1,7 @@
 {
   "name": "victoriawey-dsh-plugin",
   "version": "1.0.0",
-  "description": "DeepSeek Harness (dsh) bundle: Victoria Wey - cross-border trade scouting MCP (find buyers/suppliers, market analysis)",
+  "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://victoriawey.com",

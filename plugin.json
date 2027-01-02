@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "victoria-wey",
   "version": "1.0.0",
-  "description": "Cross-border trade scouting agent: market selection, market analysis, buyer and supplier scouting with verified trade profiles.",
+  "description": "Pay-per-result cross-border trade scouting agent: $0 if no qualified companies found; contacts, KYB",
   "author": {
     "name": "Victoria Wey",
     "email": "support@victoriawey.com",

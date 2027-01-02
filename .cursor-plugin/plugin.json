@@ -2,7 +2,7 @@
   "name": "victoria-wey",
   "displayName": "Victoria Wey",
   "version": "1.0.0",
-  "description": "Cross-border trade scouting agent: market selection, market analysis, and buyer/supplier scouting via a remote MCP server (tools: ask_victoria, get_pricing).",
+  "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
   "author": {
     "name": "Victoria Wey",
     "email": "support@victoriawey.com"

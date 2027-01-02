@@ -8,7 +8,7 @@
     {
       "name": "victoria-wey",
       "source": "./",
-      "description": "Cross-border trade scouting agent: market selection, market analysis, buyer/supplier scouting. MCP tools: ask_victoria, get_pricing.",
+      "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
       "version": "1.0.0"
     }
   ]

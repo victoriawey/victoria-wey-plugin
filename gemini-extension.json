@@ -1,7 +1,7 @@
 {
   "name": "victoria-wey-plugin",
   "version": "1.0.0",
-  "description": "Victoria Wey — cross-border trade scouting agent: market selection, market analysis, buyer and supplier scouting.",
+  "description": "Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.",
   "mcpServers": {
     "victoriawey": {
       "httpUrl": "https://mcp.victoriawey.com/mcp",

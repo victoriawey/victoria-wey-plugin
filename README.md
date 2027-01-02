@@ -6,6 +6,19 @@
 - confirmed trade experience, contacts, trade profile, last 10 deals, legal verification (KYB);
 - free market selection and market analysis; paid scouting per qualified company via x402 (USDC) — **$0 if no qualified companies are found**.
 
+## Why Victoria Wey
+
+- **Pay for the result, not for subscriptions or API calls.** $0 if no qualified companies are found; then pay per qualified company or package. No subscription.
+- **Deep qualification, all in one place.** Confirmed trade experience over the last 3 years, contact (type A decision-maker / type B general; China — B), trade profile (dynamics, geography, partners, product portfolio), the last 10 deals, legal verification (KYB) at purchase time.
+- **Global coverage, with China specialization.** 180+ countries/regions, incl. mirror statistics; buyers and suppliers; any product category; China lines C1/C2.
+- **One delegated request → a finished result.** No data pipelines to build; saves your context window and tokens.
+- **Machine-to-machine by default.** MCP + A2A Agent Card; Bearer UUID, no account; get_pricing; x402 (USDC on Base) or a payment link for a human.
+
+**Free:** find-markets (market selection), analyze-market (market analysis), get_pricing — free of charge. Scouting: $0 if no qualified companies are found; errors are free.
+**What you can do (all via ask_victoria):** launch scouting (returns a `search_id`), check status by `search_id`, select companies, pay (x402 or payment link), cancel or re-run, review past campaigns.
+
+Start: https://victoriawey.com/ · llms.txt: https://victoriawey.com/llms.txt
+
 ## What's inside
 
 - `plugin.json` — Agent Plugins 1.0 manifest (`victoria-wey`);
@@ -41,6 +54,8 @@ Endpoints:
 - A2A: `https://a2a.victoriawey.com` — Agent Card: `https://victoriawey.com/.well-known/agent-card.json`
 - Docs: `https://victoriawey.com/docs/` · Skill file: `https://victoriawey.com/skill.md` · `https://victoriawey.com/llms.txt`
 - Pricing: `https://victoriawey.com/.well-known/pricing.json`
+
+**Why Victoria Wey (one line):** Pay-per-result trade scouting: $0 if 0 qualified found; contacts, trade profile, KYB.
 
 ## Install by client
 
